@@ -1,0 +1,54 @@
+# Meslek Plugin - Tamamen Özelleştirilebilir
+
+jobs:
+  doctor:
+    bandage-duration: 5
+  hacker:
+    min-money: 100
+    max-money: 1500
+  police:
+    reward: 450
+    jail-duration: 300 # saniye (5 dakika)
+  garbage-collector:
+    min-money: 100
+    max-money: 400
+
+cooldowns:
+  robbery_location: 120
+  trash_location: 120
+  personal_robbery: 300
+  bandage: 30
+
+signs:
+  atm:
+    line1: "&a[ATM]"
+    line2: "&7Durum:"
+    available: "&aSoyulabilir"
+    cooldown: "&cSoyulmuş (&e%time%&cs)"
+  bank:
+    line1: "&6[BANKA]"
+    line2: "&7Durum:"
+    available: "&aSoyulabilir"
+    cooldown: "&cSoyulmuş (&e%time%&cs)"
+  trash:
+    line1: "&8[ÇÖP KUTUSU]"
+    line2: "&7Durum:"
+    available: "&aAlınabilir"
+    cooldown: "&cAlındı (&e%time%&cs)"
+
+custom-items:
+  bandage:
+    name: "&aBandaj"
+    material: PAPER
+    lore:
+      - "&7Doktorlar tarafından kullanılır"
+  tablet:
+    name: "&9Hacker Tableti"
+    material: CLOCK
+    lore:
+      - "&7Banka ve ATM soymak için"
+  handcuff:
+    name: "&6Kelepçe"
+    material: IRON_BARS
+    lore:
+      - "&7Polisler tarafından kullanılır"

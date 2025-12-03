@@ -1,0 +1,51 @@
+# plugin.yml
+name: MeslekPlugin
+version: 1.0.0
+main: com.yourplugin.meslekplugin.Main
+author: Mystic
+description: Özel meslek sistemi plugin
+api-version: 1.13
+
+softdepend: [Vault, Essentials, PlaceholderAPI]
+
+commands:
+  meslekdoktor:
+    description: Doktor mesleği seç
+  meslekhacker:
+    description: Hacker mesleği seç
+  meslekpolis:
+    description: Polis mesleği seç
+  meslekcopcu:
+    description: Çöpçü mesleği seç
+  setbandaj:
+    description: Bandaj itemi ayarla
+  removebandaj:
+    description: Bandaj itemi kaldır
+  settablet:
+    description: Tablet itemi ayarla
+  removetablet:
+    description: Tablet itemi kaldır
+  setkelepce:
+    description: Kelepçe itemi ayarla
+  removekelepce:
+    description: Kelepçe itemi kaldır
+  setatm:
+    description: ATM konumu ayarla
+  setbank:
+    description: Banka konumu ayarla
+  setcop:
+    description: Çöp kutusu ayarla
+  sethapis:
+    description: Hapishane konumunu ayarla
+  meslek:
+    description: Meslek menüsünü aç
+    aliases: [jobs]
+  meslekreload:
+    description: /meslek reload
+    usage: /meslek reload
+    aliases: [relo]
+
+permissions:
+  meslekplugin.admin:
+    description: Admin yetkileri
+    default: op
